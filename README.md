@@ -8,9 +8,9 @@
 
 ## Etapes
 
-1. [indiv] Exploration d'un dataset et d'un modèle, grâce au répertoire https://github.com/MarieSacksick/ia_tp1_exploration
-2. [indiv] Exploration du stockage et des méthodes de partage d'un modèle de machine learning, grâce au répertoire https://github.com/MarieSacksick/ia_tp2_partage_modeles
-3. [trinome] Debrief et présentation : individuellement, présenter un des sujets au choix, pendant 5 minutes, sur les apprentissages fait pendant ce TP :   
+1. Exploration d'un dataset et d'un modèle, grâce au répertoire https://github.com/MarieSacksick/ia_tp1_exploration
+2. Exploration du stockage et des méthodes de partage d'un modèle de machine learning, grâce au répertoire https://github.com/MarieSacksick/ia_tp2_partage_modeles
+3. Debrief et présentation : individuellement, présenter un des sujets au choix, pendant 5 minutes, sur les apprentissages fait pendant ce TP :   
     c. Quelles sont les différentes solutions de sérialisation ? A la fois en machine learning, mais également en deep learning ? (aller voir picklescan, skops, safetensor, pickle et joblib)  
     y. Expliquer la différence entre Random Forest, Régression Logistique et Gradient Boosting. Comment fonctionnent chacun de ces modèles ? Quelles sont les librairies qui implémentent ces algorithmes ?  
     b. Quelles sont les différentes façons d'évaluer un modèle de classification binaire ? d'un point de vue technique, mais également d'un point de vue de la stabilité du modèle ? (présenter notamment la cross-validation)  
